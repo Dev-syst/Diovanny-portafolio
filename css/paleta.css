@@ -1,0 +1,12 @@
+:root {
+  --fondo: #101216;
+  --superficie: #191D24;
+  --borde: #323947;
+  --texto: #F5F6F8;
+  --texto-secundario: #BBC4D2;
+  --acento: #7AA7FF;
+  --texto-sobre-acento: #101216;
+  --fondo-mapa: #11151A;
+  --superficie-nodo: #222E45;
+  --linea-mapa: #6387CD;
+}

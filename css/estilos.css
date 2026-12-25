@@ -1,0 +1,352 @@
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.cabecera {
+    background-color: var(--superficie);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.identidad {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.identidad h1 {
+    margin: 0;
+}
+
+.avatar-cabecera {
+    height: 80px;
+    width: auto;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto-secundario);
+    transition: color 300ms ease;
+}
+
+nav a:hover {
+    color: var(--acento);
+}
+
+.inicio {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: var(--fondo);
+}
+
+.inicio-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.inicio p,
+.contacto p {
+    font-size: 18px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+.contacto p {
+    max-width: 600px;
+    margin: 0px auto 24px;
+}
+
+.inicio a {
+    background-color: var(--acento);
+    color: var(--fondo);
+    margin-top: 20px;
+    transition: transform 300ms ease;
+}
+
+.inicio a,
+.contacto a {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contacto a {
+    margin: 0 8px;
+}
+
+.inicio a:hover {
+    transform: translateY(-3px);
+
+}
+
+.contenedor-proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+
+}
+
+.proyecto,
+.sobre-mi,
+.competencias {
+    background-color: var(--superficie-nodo);
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+
+}
+
+.proyecto {
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.proyecto:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transform: translateY(-5px);
+}
+
+.proyectos,
+.contacto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.contacto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.proyecto h3,
+.perfil h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.perfil h3 {
+    margin-bottom: 16px;
+}
+
+.proyecto p,
+.sobre-mi p {
+    font-size: 16px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.sobre-mi p {
+    line-height: 1.8;
+    margin: 0;
+}
+
+.proyecto button{
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.proyecto button,
+.boton-linkedin,
+.boton-correo {
+    background-color: transparent;
+    color: var(--acento);
+    border: 1px solid var(--acento);
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.proyecto button:hover,
+.boton-linkedin:hover,
+.boton-correo:hover {
+    background-color: var(--acento);
+    color: var(--fondo);
+}
+
+.proyectos h2,
+.perfil h2 {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.perfil,
+.contacto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.contenedor-perfil {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.sobre-mi,
+.competencias {
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.sobre-mi:hover,
+.competencias:hover {
+    background-color: var(--superficie);
+    border-color: var(--acento);
+}
+
+.competencias ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.competencias li {
+    display: flex;
+    align-self: flex-start;
+    font-size: 16px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+    padding: 7px 0;
+}
+
+.competencias li::before {
+    content: "✓";
+    color: var(--acento);
+    gap: 12px;
+    font-weight: 600;
+}
+
+.piePagina {
+    background-color: var(--superficie);
+    color: var(--texto-secundario);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 14px;
+    border-top: 1px solid var(--borde);
+}
+
+.video-proyecto{
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.video-proyecto video{
+ width: 100%;
+ height: auto;
+ border-radius: 12px;   
+}
+
+.boton-menu {
+    display: none;
+    background-color: transparent;
+    color: var(--acento);
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-size: 26px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 768px) {
+
+    .contenedor-proyectos,
+    .contenedor-perfil {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .inicio {
+        padding: 40px 20px;
+    }
+
+    .inicio h1 {
+        font-size: 32px;
+    }
+
+    .proyectos,
+    .perfil,
+    .contacto {
+        padding: 40px 20px;
+    }
+
+    .proyectos h2,
+    .perfil h2,
+    .contacto h2 {
+        font-size: 28px;
+    }
+
+    .cabecera {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .identidad h1 {
+        font-size: 22px;
+    }
+
+    .avatar-cabecera {
+        height: 60px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .boton-menu {
+    display: block;
+}
+
+.menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.menu.activo {
+    display: flex;
+}
+}
+@media (max-width: 480px) {
+
+    .contacto a {
+    display: block;
+    margin: 0 0 12px 0;
+}
+}
+
