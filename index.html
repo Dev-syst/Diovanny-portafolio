@@ -1,23 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 
+<!-- Configuración de la página -->
 <head>
-    <title>Portafolio Diovanny Ledesma</title>
+    <title>Diovanny Ledesma - Desarrollador web y analista de datos</title>
+    <meta name="description" content="Portafolio de Diovanny Ledesma con proyectos de desarrollo web, analisis de datos, redes y videovigilancia">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/paleta.css ">
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
+    <!-- Cabecera -->
     <header class="cabecera">
 
+        <!-- Identidad -->
         <div class="identidad">
             <img src="assets/imagenes/diovanny-avatar.svg" alt="Avatar de Diovanny Ledesma" class="avatar-cabecera">
 
             <h1>Diovanny Ledesma</h1>
         </div>
 
+        <!-- Menú de navegación -->
         <button class="boton-menu" aria-label="Menú de navegación" aria-expanded="false">
             ☰
         </button>
@@ -26,10 +32,13 @@
             <a href="#proyectos">Proyectos</a>
             <a href="#perfil">Perfil</a>
             <a href="#contacto">Contacto</a>
+            <a href="#experiencia">Experiencia</a>
 
         </nav>
     </header>
+    <!-- Contenido principal -->
     <main>
+        <!-- Inicio -->
         <section class="inicio" id="inicio">
 
             <p>Portafolio técnico</p>
@@ -38,39 +47,47 @@
             <a href="#proyectos">Ver proyectos</a>
 
         </section>
+        <!-- Proyectos -->
         <section class="proyectos" id="proyectos">
             <h2>Proyectos</h2>
             <div class="video-proyecto"><video src="assets/videos/Video portafolio.mp4" controls></video></div>
             <div class="contenedor-proyectos">
+                <!-- OrbeOps -->
                 <article class="proyecto">
                     <h3>OrbeOps</h3>
-                    <p>Desarrollo de un panel para el monitoreo de equipos y la gestión de alertas de mi Home Lab.</p>
-                    <button>Proximamente</button>
+                    <span class="estado-proyecto en-desarrollo">En desarrollo</span>
+                    <p> Proyecto de software actualmente en desarrollo, orientado
+                        a la monitorización de dispositivos, automatización de
+                        procesos y gestión de incidencias tecnológicas mediante
+                        inteligencia artificial.</p>
+                    <button data-proyecto="orbeops">Ver proyecto</button>
                 </article>
+                <!-- Combustibles RD -->
                 <article class="proyecto">
                     <h3>Combustibles RD</h3>
+                    <span class="estado-proyecto completado">Completado</span>
                     <p>Participación en un proyecto grupal de análisis de datos, realizando la limpieza de datos
                         mediante
                         Pandas.</p>
-                    <button>Proximamente</button>
+                    <button data-proyecto="combustiblesrd">Ver proyecto</button>
                 </article>
-                <article class="proyecto">
-                    <h3>Validación de inventarios</h3>
-                    <p>Validación de existencias de una ferretería, verificación de artículos y eliminación de registros
-                        duplicados.</p>
-                    <button>Proximamente</button>
-                </article>
+                <!-- Home Lab -->
                 <article class="proyecto">
                     <h3>Home Lab</h3>
-                    <p>Diseño de infraestructura tecnológica doméstica para practicar administración de redes,
-                        videovigilancia IP y virtualización.</p>
-                    <button>Proximamente</button>
+                    <span class="estado-proyecto en-desarrollo">En desarrollo</span>
+                    <p> Proyecto personal actualmente en desarrollo, orientado
+                        al diseño e implementación de una infraestructura
+                        tecnológica doméstica que integra administración de redes,
+                        servidores y sistemas de videovigilancia IP.</p>
+                    <button data-proyecto="homelab">Ver proyecto</button>
                 </article>
             </div>
         </section>
+        <!-- Perfil -->
         <section class="perfil" id="perfil">
             <h2>Perfil</h2>
             <div class="contenedor-perfil">
+                <!-- Sobre mí -->
                 <div class="sobre-mi">
                     <h3>Sobre mi</h3>
                     <p>Soy estudiante de Licenciatura en Informática y profesional del soporte técnico, con interés en
@@ -81,6 +98,7 @@
                         resolver
                         problemas reales.</p>
                 </div>
+                <!-- Competencias -->
                 <div class="competencias">
                     <h3>Competencias técnicas</h3>
                     <ul>
@@ -98,18 +116,208 @@
                 </div>
             </div>
         </section>
+        <!-- Experiencia profesional -->
+        <section class="experiencia" id="experiencia">
+            <h2>Experiencia profesional</h2>
+
+            <div class="contenedor-experiencia">
+
+                <!-- Auxiliar de Informática -->
+
+                <article class="experiencia-laboral">
+                    <h3 class="cargo">Auxiliar de Informática</h3>
+
+                    <p class="institucion">Colegio San Martín de Porres</p>
+
+                    <p class="periodo-laboral">Abril de 2026 – Actualidad</p>
+
+                    <p class="descripcion">
+                        Responsable de brindar soporte técnico institucional,
+                        impartir docencia y contribuir al funcionamiento de
+                        los recursos tecnológicos del centro educativo.
+                    </p>
+
+                    <ul class="responsabilidades">
+                        <li>Docencia en informática y robótica.</li>
+                        <li>Soporte técnico institucional.</li>
+                        <li>Diagnóstico y mantenimiento de equipos informáticos.</li>
+                        <li>Gestión de Microsoft 365 y Microsoft Teams.</li>
+                        <li>Coordinación de la sala de tareas.</li>
+                        <li>Apoyo tecnológico en actividades institucionales.</li>
+                        <li>Elaboración de documentación e informes.</li>
+                    </ul>
+                </article>
+
+                <!-- Servicios independientes -->
+
+                <article class="experiencia-laboral">
+                    <h3 class="cargo">Servicios técnicos independientes</h3>
+
+                    <p class="institucion">Profesional independiente</p>
+
+                    <p class="periodo-laboral">Julio de 2025 – Actualidad</p>
+
+                    <p class="descripcion">
+                        Prestación de servicios informáticos independientes,
+                        orientados a la resolución de problemas técnicos,
+                        mantenimiento y optimización de equipos.
+                    </p>
+
+                    <ul class="responsabilidades">
+                        <li>Soporte técnico presencial y remoto.</li>
+                        <li>Diagnóstico de fallas de hardware y software.</li>
+                        <li>Mantenimiento preventivo y correctivo.</li>
+                        <li>Optimización del rendimiento de computadoras.</li>
+                        <li>Instalación y configuración de sistemas operativos.</li>
+                        <li>Sustitución de componentes informáticos.</li>
+                        <li>Venta de accesorios informáticos.</li>
+                    </ul>
+                </article>
+
+                <!-- Pasantía -->
+
+                <article class="experiencia-laboral">
+                    <h3 class="cargo">Pasante de Informática</h3>
+
+                    <p class="institucion">Colegio San Martín de Porres</p>
+
+                    <p class="periodo-laboral">Enero de 2026 – Abril de 2026</p>
+
+                    <p class="descripcion">
+                        Experiencia práctica enfocada en el soporte técnico,
+                        la infraestructura tecnológica y los sistemas de
+                        videovigilancia. Al finalizar este período, fui
+                        contratado como Auxiliar de Informática.
+                    </p>
+
+                    <ul class="responsabilidades">
+                        <li>Apoyo en infraestructura tecnológica.</li>
+                        <li>Instalación y configuración de cámaras IP.</li>
+                        <li>Tendido e identificación de cableado.</li>
+                        <li>Instalación de tuberías para canalización.</li>
+                        <li>Apoyo en actividades de soporte técnico.</li>
+                        <li>Colaboración en el mantenimiento de equipos.</li>
+                    </ul>
+                </article>
+
+                <!-- Ferretech -->
+
+                <article class="experiencia-laboral">
+                    <h3 class="cargo">Validación de inventarios</h3>
+
+                    <p class="institucion">Ferretech</p>
+
+                    <p class="periodo-laboral">Octubre – Noviembre de 2026</p>
+
+                    <p class="descripcion">
+                        Colaboración temporal de tres fines de semana,
+                        enfocada en la revisión y validación de inventarios
+                        para mejorar la consistencia de los registros.
+                    </p>
+
+                    <ul class="responsabilidades">
+                        <li>Verificación física de artículos.</li>
+                        <li>Comparación de existencias físicas con registros digitales.</li>
+                        <li>Identificación de inconsistencias en el inventario.</li>
+                        <li>Identificación de registros duplicados.</li>
+                        <li>Validación de información de productos.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+        <!-- Contacto -->
         <section class="contacto" id="contacto">
             <h2>Contacto</h2>
             <p>¿Tienes algún proyecto o propuesta profesional? Puedes contactarme a través de los siguientes medios.</p>
             <a class="boton-correo" href="mailto:licdo.diovannyledesma@gmail.com">Enviar correo</a>
             <a class="boton-linkedin" href="https://www.linkedin.com/in/diovanny-ledesma-403a57278" target="_blank"
                 rel="noopener">LinkedIn</a>
+            <a class="boton-curriculum" href="assets/cv/CV-Diovanny-Ledesma.pdf" target="_blank"
+                rel="noopener">Curriculum vitae</a>
         </section>
     </main>
+
+    <!-- Modal de proyectos -->
+    <dialog id="modal-proyecto" aria-labelledby="titulo-proyecto">
+
+        <!-- Cabecera del modal -->
+        <div class="cabecera-modal">
+            <h2 id="titulo-proyecto"></h2>
+            <button type="button" aria-label="Cerrar ventana" id="cerrar-modal">
+                &times;
+            </button>
+        </div>
+
+        <!-- Cuerpo del modal -->
+        <div class="cuerpo-modal">
+
+            <div class="informacion-proyecto">
+                <h3>Descripción</h3>
+                <p id="descripcion-proyecto"></p>
+
+                <h3>Mi participación</h3>
+                <p id="participacion-proyecto"></p>
+            </div>
+
+            <!-- Galería -->
+            <div class="evidencia-proyecto">
+
+                <figure class="galeria-proyecto">
+
+                    <img id="imagen-proyecto" alt="Evidencia del proyecto">
+
+                    <figcaption id="descripcion-imagen"></figcaption>
+
+                </figure>
+
+                <!-- Controles de galería -->
+                <div class="controles-galeria" id="controles-galeria">
+
+                    <button type="button" id="imagen-anterior" aria-label="Imagen anterior">
+                        &#10094;
+                    </button>
+
+                    <span id="contador-imagenes">1 / 1</span>
+
+                    <button type="button" id="imagen-siguiente" aria-label="Imagen siguiente">
+                        &#10095;
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Detalles del proyecto -->
+        <div class="detalles-proyecto">
+
+            <div class="detalle-proyecto">
+                <h3>Objetivos</h3>
+                <p id="objetivos-proyecto"></p>
+            </div>
+
+            <div class="detalle-proyecto">
+                <h3>Tecnologías</h3>
+                <p id="tecnologias-proyecto"></p>
+            </div>
+
+            <div class="detalle-proyecto">
+                <h3>Resultados</h3>
+                <p id="resultados-proyecto"></p>
+            </div>
+
+        </div>
+
+    </dialog>
+    <!-- Pie de página -->
     <footer class="piePagina">
         <p>© 2026 diovannyledesma. Todos los derechos reservados</p>
     </footer>
+    <!-- Scripts -->
     <script src="js/menu.js"></script>
+    <script src="js/proyectos.js"></script>
 </body>
 
 

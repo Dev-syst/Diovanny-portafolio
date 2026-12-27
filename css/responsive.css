@@ -1,0 +1,106 @@
+/* Diseño responsive */
+
+/* Hasta 768 px */
+@media (max-width: 768px) {
+
+    /* Cuadrículas */
+    .contenedor-proyectos,
+    .contenedor-perfil,
+    .contenedor-experiencia {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Espacios y títulos */
+    .inicio,
+    .proyectos,
+    .perfil,
+    .experiencia,
+    .contacto {
+        padding: 40px 20px;
+    }
+
+    .inicio h1 {
+        font-size: 32px;
+    }
+
+    .proyectos h2,
+    .perfil h2,
+    .experiencia h2,
+    .contacto h2 {
+        font-size: 28px;
+    }
+
+    /* Cabecera */
+    .cabecera {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .identidad h1 {
+        font-size: 22px;
+    }
+
+    .avatar-cabecera {
+        height: 60px;
+    }
+
+    /* Menú móvil */
+    .boton-menu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .menu.activo {
+        display: flex;
+    }
+
+    /* Modal */
+    #modal-proyecto {
+        padding: 24px;
+        width: 95%;
+    }
+
+    .cuerpo-modal {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .detalles-proyecto {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cabecera-modal h2 {
+        font-size: 24px;
+    }
+}
+
+/* Hasta 480 px */
+@media (max-width: 480px) {
+
+    /* Botones de contacto */
+    .contacto a {
+        display: block;
+        margin: 0 0 12px 0;
+    }
+
+    /* Modal */
+    #modal-proyecto,
+    .detalle-proyecto {
+        padding: 16px;
+    }
+
+    .cabecera-modal h2 {
+        font-size: 20px;
+    }
+}
