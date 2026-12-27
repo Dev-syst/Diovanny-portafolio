@@ -1,35 +1,63 @@
-# Portafolio de Diovanny Ledesma
+# Portafolio técnico | Diovanny Ledesma
 
-Portafolio técnico personal, hecho a mano en HTML, CSS y JavaScript. Una sola página adaptable a celular y computadora. La primera versión será pequeña; TypeScript y los filtros de proyectos quedan para más adelante.
+Portafolio personal de un estudiante de Licenciatura en Informática (UASD), auxiliar de informática y profesional del soporte técnico.
 
-## Estructura
+Este proyecto reúne mi experiencia, competencias y proyectos de aprendizaje en desarrollo de software, análisis de datos, redes e infraestructura tecnológica.
 
-- `index.html`: vacío. Aquí escribirás la estructura.
-- `css/paleta.css`: variables de color listas para reutilizar.
-- `css/estilos.css`: vacío. Aquí escribirás el diseño.
-- `js/menu.js`: vacío. Aquí programarás el menú móvil.
-- `docs/BRANDING.md`: guía visual acordada.
-- `assets/imagenes/`: espacio para capturas y recursos.
+**[Ver portafolio en línea](https://dev-syst.github.io/Diovanny-portafolio/)**
 
-Abre esta carpeta completa en VS Code. No necesitas instalar dependencias para empezar.
+## Proyectos destacados
 
-## Contenido
+| Proyecto | Mi aporte | Estado |
+| --- | --- | --- |
+| **OrbeOps** | Diseño y planificación de un prototipo para monitorizar y administrar infraestructura tecnológica. La interfaz utiliza datos simulados. | En desarrollo |
+| **Combustibles RD** | Limpieza de 10 conjuntos de datos con Python y Pandas, eliminación de 387 duplicados exactos del IPC y documentación de anomalías del GLP. Trabajo colaborativo. | Completado |
+| **HomeLab** | Diseño de la topología de red, servidor local, videovigilancia IP y planificación de la implementación por fases. | En desarrollo |
 
-**Inicio.** Tu nombre y una presentación breve: «Soy auxiliar de informática y docente de Informática y Robótica. Trabajo en soporte técnico y desarrollo proyectos de datos y monitoreo para mi HomeLab». El botón «Ver proyectos» lleva a Proyectos.
+## Funcionalidades
 
-**Proyectos.** Una tarjeta por trabajo: problema, aporte personal y estado. La lista puede crecer.
-- **OrbeOps:** prototipo inicial propio; interfaz con ayuda de IA. Demo con datos simulados, no monitoreo en vivo.
-- **HomeLab - Infraestructura de redes y videovigilancia:** proyecto personal en planificación. Diseñé la topología, el plano de canalización exterior y el presupuesto por fases para una red doméstica, cuatro cámaras IP y un servidor local con Proxmox. El objetivo es aprender administración de redes practicando VLAN, direccionamiento IP, DHCP, firewall y monitoreo. Implementación y pruebas pendientes; OrbeOps es el proyecto de software complementario.
-- **Combustibles RD:** trabajo de cinco personas. Mi aporte fue limpiar los datos con pandas.
-- **Validación de inventario:** comparé existencias físicas y digitales; encontré productos con stock en el sistema pero ausentes físicamente y productos vendidos sin registro.
+- Diseño adaptable a computadora, tableta y móvil.
+- Navegación por secciones y menú móvil.
+- Fichas de proyectos con descripciones y galerías de evidencias.
+- Perfil, experiencia profesional y competencias técnicas.
+- Currículum público en PDF y enlaces de contacto.
 
-**Perfil.** Descripción ampliada: Licenciatura en Informática en la UASD, docencia, soporte y mantenimiento de equipos, Microsoft 365 y Teams. Experiencia técnica: montaje y configuración de cámaras, colocación de tubería e identificación de cableado. NVR y Sonoff quedan como próximos aprendizajes, no como experiencia. El botón «Contacto» lleva al pie.
+## Tecnologías
 
-**Contacto.** Un solo pie con «Enviar correo» y «Ver LinkedIn». El correo lo elige Diovanny; no dejar un botón que apunte a una dirección inventada. LinkedIn: https://www.linkedin.com/in/diovanny-ledesma-403a57278/. WhatsApp queda fuera de esta versión.
+- **HTML5:** estructura y contenido semántico.
+- **CSS3:** paleta de colores, Flexbox, Grid, diseño responsive y transiciones.
+- **JavaScript:** navegación móvil, actualización del contenido de los proyectos y control de las galerías.
+- **Git y GitHub Pages:** control de versiones y publicación.
 
-## Cómo vamos a construirlo
+El sitio no requiere frameworks, dependencias adicionales ni un servidor de aplicaciones.
 
-1. **Primer reto:** escribe solo la sección de Inicio en HTML, con tu nombre como título principal y una introducción breve. Abre el archivo y confirma que el navegador muestra el texto.
-2. Añade Proyectos, Perfil y el pie. Haz que todos los enlaces lleven a su sección; usa identificadores claros: inicio, proyectos, perfil y contacto.
-3. Conecta primero la paleta y luego tus estilos. En vertical, usa una columna, textos breves y tarjetas compactas. En escritorio, menú visible arriba y tarjetas en columnas si hay espacio.
-4. En pantallas estrechas, crea un botón «Menú» abajo a la derecha. El panel se abre hacia arriba con Inicio, Proyectos, Perfil y Contacto. Tras elegir una opción, se cierra y salta a la sección; Contacto lleva al pie. Comprueba que el botón no tape los enlaces del pie y que el menú se pueda usar con teclado.
+## Estructura del repositorio
+
+```text
+index.html
+css/
+  paleta.css
+  estilos.css
+  responsive.css
+js/
+  menu.js
+  proyectos.js
+assets/
+  imagenes/
+  videos/
+  cv/
+docs/
+  BRANDING.md
+```
+
+Para explorar el código localmente, abre la carpeta del proyecto en tu editor y `index.html` en un navegador.
+
+## Desarrollo
+
+**Versión 2.0:** incorporación de las fichas de proyectos, galerías, experiencia profesional y currículum. Es un proyecto de aprendizaje práctico que seguiré mejorando a medida que adquiera nuevas competencias.
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/diovanny-ledesma-403a57278/)
+- [Correo profesional](mailto:licdo.diovannyledesma@gmail.com)
+- [Currículum en PDF](assets/cv/CV-Diovanny-Ledesma.pdf)
