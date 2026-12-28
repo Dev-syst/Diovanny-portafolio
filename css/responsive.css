@@ -51,6 +51,7 @@
     }
 
     .menu {
+        margin-right: 0;
         display: none;
         flex-direction: column;
         flex-wrap: wrap;
